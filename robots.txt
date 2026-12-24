@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awlotcrc.github.io/vin-check-guide-668/sitemap.xml
